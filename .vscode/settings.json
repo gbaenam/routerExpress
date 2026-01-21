@@ -1,0 +1,10 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#292660",
+        "titleBar.activeBackground": "#393587",
+        "titleBar.activeForeground": "#FAFAFD"
+    },
+    "cSpell.words": [
+        "routerexpress"
+    ]
+}

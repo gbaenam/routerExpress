@@ -1,0 +1,22 @@
+{
+  "name": "router-express",
+  "version": "1.0.0",
+  "description": "Ejemplo básico de Router con Express",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gbaenam/routerExpress.git"
+  },
+  "author": "Germán Baena",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gbaenam/routerExpress/issues"
+  },
+  "homepage": "https://github.com/gbaenam/routerExpress#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
